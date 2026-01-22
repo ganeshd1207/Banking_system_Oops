@@ -22,6 +22,5 @@ class BankAccount:
 acc = BankAccount("Ganesh",1000)
 acc.deposit(500)
 acc.withdraw(200)
-
 name, balance = acc.get_details()
 print(f"Remaining balance in {name} is {balance}")
